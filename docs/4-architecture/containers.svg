@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="932" viewBox="0 0 1120 932">
+<defs><marker id="tip" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#47657b"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="55" y="20" width="436" height="126" fill="#144366" stroke="none" stroke-width="2" rx="25" stroke-dasharray="none"/>
+<text x="273" y="60" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="white">Member</text>
+<text x="273" y="84" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="16" fill="#d9edf9">[Person]</text>
+<text x="273" y="112" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="18" fill="white">Reserves a room for a meeting</text>
+<rect x="629" y="20" width="436" height="126" fill="#144366" stroke="none" stroke-width="2" rx="25" stroke-dasharray="none"/>
+<text x="847" y="60" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="white">Space Manager</text>
+<text x="847" y="84" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="16" fill="#d9edf9">[Person]</text>
+<text x="847" y="112" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="18" fill="white">Manages the schedule and closes bookings</text>
+<rect x="24" y="226" width="713" height="692" fill="#f4f9fb" stroke="#5990a3" stroke-width="2" rx="13" stroke-dasharray="8 5"/>
+<text x="408" y="905" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" fill="#176385">Meeting-room booking in a coworking space</text>
+<rect x="193" y="290" width="430" height="126" fill="#126783" stroke="none" stroke-width="2" rx="9" stroke-dasharray="none"/>
+<path d="M194 305 h428" stroke="#a4d4dd" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+<text x="408" y="330" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="white">Web App</text>
+<text x="408" y="354" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="16" fill="#d9edf9">[Container · HTML, JavaScript]</text>
+<text x="408" y="382" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="18" fill="white">Displays slots and booking results</text>
+<rect x="193" y="531" width="430" height="126" fill="#126783" stroke="none" stroke-width="2" rx="9" stroke-dasharray="none"/>
+<text x="408" y="571" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="white">API</text>
+<text x="408" y="595" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="16" fill="#d9edf9">[Container · Python, WSGI]</text>
+<text x="408" y="623" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="18" fill="white">Checks capacity, availability and</text>
+<text x="408" y="644" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="18" fill="white">transitions</text>
+<rect x="193" y="750" width="430" height="126" fill="#126783" stroke="none" stroke-width="2" rx="9" stroke-dasharray="none"/>
+<path d="M194 760 q215 22 428 0" stroke="#a4d4dd" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+<text x="408" y="790" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="white">Database</text>
+<text x="408" y="814" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="16" fill="#d9edf9">[Container · SQLite]</text>
+<text x="408" y="842" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="18" fill="white">Stores members, managers, rooms, slots</text>
+<text x="408" y="863" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="18" fill="white">and bookings</text>
+<rect x="810" y="531" width="290" height="126" fill="#535c72" stroke="none" stroke-width="2" rx="9" stroke-dasharray="none"/>
+<text x="955" y="571" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="white">Payment Provider</text>
+<text x="955" y="595" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="16" fill="#d9edf9">[Software System]</text>
+<text x="955" y="623" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="18" fill="white">Approves or declines a</text>
+<text x="955" y="644" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="18" fill="white">payment</text>
+<path d="M273 146 V287" stroke="#47657b" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#tip)"/>
+<text x="140" y="189" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="17" fill="#12324a">Books rooms and pays via</text>
+<path d="M847 146 V168 H546 V287" stroke="#47657b" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#tip)"/>
+<text x="696" y="200" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="17" fill="#12324a">Manages the schedule via</text>
+<path d="M408 416 V528" stroke="#47657b" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#tip)"/>
+<text x="546" y="466" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="17" fill="#12324a">Sends booking requests to</text>
+<text x="546" y="488" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="16" fill="#12324a">[JSON/HTTP]</text>
+<path d="M408 657 V747" stroke="#47657b" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#tip)"/>
+<text x="550" y="709" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="17" fill="#12324a">Reads and writes bookings in</text>
+<text x="550" y="731" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="16" fill="#12324a">[SQL]</text>
+<path d="M623 570 H704 V443 H955 V528" stroke="#47657b" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#tip)"/>
+<text x="945" y="395" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="17" fill="#12324a">Requests payment approval from</text>
+<text x="945" y="417" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="16" fill="#12324a">[HTTPS]</text>
+</svg>
