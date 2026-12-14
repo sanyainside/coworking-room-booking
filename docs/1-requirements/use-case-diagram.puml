@@ -1,0 +1,30 @@
+@startuml use-case-diagram
+left to right direction
+skinparam shadowing false
+skinparam packageStyle rectangle
+skinparam usecaseBackgroundColor #EAF5FA
+skinparam usecaseBorderColor #196887
+
+actor "Member" as M
+actor "Space Manager" as SM
+
+rectangle "Meeting-room booking in a coworking space" {
+  usecase "UC1 Browse Slots" as UC1
+  usecase "UC2 Book Room" as UC2
+  usecase "UC3 Pay for Booking" as UC3
+  usecase "UC4 Cancel Booking" as UC4
+  usecase "UC5 Publish Slot" as UC5
+  usecase "UC6 Close Unpaid Booking" as UC6
+  usecase "UC7 Complete Booking" as UC7
+}
+
+actor "Payment Provider" as PP <<system>>
+M -- UC1
+M -- UC2
+M -- UC3
+M -- UC4
+SM -- UC5
+SM -- UC6
+SM -- UC7
+UC3 -- PP
+@enduml

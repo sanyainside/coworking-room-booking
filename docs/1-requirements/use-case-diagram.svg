@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="770" viewBox="0 0 1120 770">
+<defs><marker id="tip" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#47657b"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="250" y="20" width="610" height="730" fill="#f6fafc" stroke="#176385" stroke-width="2" rx="4" stroke-dasharray="none"/>
+<text x="555" y="62" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#12324a">Meeting-room booking in a coworking space</text>
+<circle cx="121" cy="224" r="15" fill="#eaf5fa" stroke="#12324a" stroke-width="3"/>
+<path d="M121 239 v44 l-23 32 M121 283 l23 32 M90 256 h62" stroke="#12324a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="121" y="344" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="21" fill="#12324a">Member</text>
+<circle cx="121" cy="560" r="15" fill="#eaf5fa" stroke="#12324a" stroke-width="3"/>
+<path d="M121 575 v44 l-23 32 M121 619 l23 32 M90 592 h62" stroke="#12324a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="121" y="680" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="21" fill="#12324a">Space Manager</text>
+<path d="M157 256 L350 118" stroke="#47657b" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M157 256 L350 214" stroke="#47657b" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M157 256 L350 310" stroke="#47657b" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M157 256 L350 406" stroke="#47657b" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M157 592 L350 502" stroke="#47657b" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M157 592 L350 598" stroke="#47657b" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M157 592 L350 694" stroke="#47657b" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M760 310 H900" stroke="#47657b" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="900" y="263" width="208" height="94" fill="#eef2f6" stroke="#61798b" stroke-width="2" rx="10" stroke-dasharray="none"/>
+<text x="1004" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="17" fill="#12324a">«system»</text>
+<text x="1004" y="329" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="20" fill="#12324a">Payment Provider</text>
+<ellipse cx="555" cy="118" rx="205" ry="34" stroke="#196887" stroke-width="2" fill="#EAF5FA"/>
+<text x="555" y="125" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#12324a">UC1 Browse Slots</text>
+<ellipse cx="555" cy="214" rx="205" ry="34" stroke="#196887" stroke-width="2" fill="#EAF5FA"/>
+<text x="555" y="221" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#12324a">UC2 Book Room</text>
+<ellipse cx="555" cy="310" rx="205" ry="34" stroke="#196887" stroke-width="2" fill="#EAF5FA"/>
+<text x="555" y="317" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#12324a">UC3 Pay for Booking</text>
+<ellipse cx="555" cy="406" rx="205" ry="34" stroke="#196887" stroke-width="2" fill="#EAF5FA"/>
+<text x="555" y="413" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#12324a">UC4 Cancel Booking</text>
+<ellipse cx="555" cy="502" rx="205" ry="34" stroke="#196887" stroke-width="2" fill="#EAF5FA"/>
+<text x="555" y="509" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#12324a">UC5 Publish Slot</text>
+<ellipse cx="555" cy="598" rx="205" ry="34" stroke="#196887" stroke-width="2" fill="#EAF5FA"/>
+<text x="555" y="605" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#12324a">UC6 Close Unpaid Booking</text>
+<ellipse cx="555" cy="694" rx="205" ry="34" stroke="#196887" stroke-width="2" fill="#EAF5FA"/>
+<text x="555" y="701" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="21" fill="#12324a">UC7 Complete Booking</text>
+</svg>
