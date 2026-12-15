@@ -1,49 +1,48 @@
-# Журнал використання ШІ
+# AI log
 
-**Громов Олександр · ІПЗ-31**
+## Lab 1 — 14.12.2026
 
-[Бронювання переговорних кімнат у коворкінгу](../README.md) · 14–15 грудня 2026 року
+| | |
+| --- | --- |
+| **Tool** | ChatGPT (Codex) |
+| **What I asked** | I asked Codex to check which topics were available and draft the system description, business rules, use case diagram and UC2 Book Room specification for a coworking space. |
+| **What I accepted** | I expanded the business rules and kept booking and payment as separate use cases. I checked that a booking in `PendingPayment` already reserves the slot, as required by BR-3. |
+| **What I rejected, and why** | |
 
-Для всіх п’яти робіт я використовував ChatGPT (Codex). Я створив репозиторій, надав методичку, шаблон `starter.zip` і приклад `topicboard-example.zip`. За моїм запитом Codex підготував початкові версії моделей, документації, коду й тестів та опублікував файли на GitHub. Нижче описую, що я перевірив сам і які рішення залишив у проєкті.
+## Lab 2 — 14.12.2026
 
-## [ЛР1. Вимоги](1-requirements/README.md)
+| | |
+| --- | --- |
+| **Tool** | ChatGPT (Codex) |
+| **What I asked** | I asked Codex to create a class diagram, an ERD and a table mapping the classes and relationships to the database schema. |
+| **What I accepted** | I checked the multiplicities in both diagrams using a cancellation followed by a new booking. I kept the one-to-many relationship because one `Slot` can have several `Booking` records over time. |
+| **What I rejected, and why** | I ruled out `UNIQUE(slot_id)` on the entire bookings table because a cancelled booking would prevent anyone from booking that slot again. |
 
-**Запит.** Звірити теми з таблицею групи й підготувати діаграму варіантів використання та специфікацію основного сценарію за зразком викладача.
+## Lab 3 — 14.12.2026
 
-**Моя робота.** Доповнив бізнес-правила й перевірив, у який момент кімната стає недоступною для інших. Залишив окремі сценарії бронювання та оплати. Після UC2 учасник уже має номер бронювання, хоча ще не сплатив за кімнату. Тому за BR-3 стан `PendingPayment` також займає годину.
+| | |
+| --- | --- |
+| **Tool** | ChatGPT (Codex) |
+| **What I asked** | I asked Codex to model UC2 in a sequence diagram and draft the state machine and state-event table for `Booking`. |
+| **What I accepted** | I checked the guards for `pay` and `expire`. For a slot starting at 10:00, the member can still pay at 09:59:59. At 10:00, the manager can mark the unpaid booking as `Expired`. |
+| **What I rejected, and why** | I ruled out allowing payment at the exact start time because both `pay` and `expire` would then be valid at the same instant. |
 
-**Що відхилив.** Серед запропонованих тем був прокат туристичного спорядження. Цю тему вже зайняли в групі, тому для проєкту обрав бронювання переговорних кімнат.
+## Lab 4 — 14.12.2026
 
-## [ЛР2. Структура і дані](2-structure/README.md)
+| | |
+| --- | --- |
+| **Tool** | ChatGPT (Codex) |
+| **What I asked** | I asked Codex to generate the C4 context and container views from one Structurizr DSL model and document how to prevent double bookings in ADR-001. |
+| **What I accepted** | I chose SQLite for the local demo because it requires no separate database server. I kept `BEGIN IMMEDIATE` and the partial unique index `one_active_booking`, taking into account that SQLite allows only one writer at a time. |
+| **What I rejected, and why** | I ruled out checking availability and inserting the booking in separate transactions. Two requests could both see the same slot as available. |
 
-**Запит.** Побудувати діаграму класів та ERD для обраної системи й показати відповідність між ними.
+## Lab 5 — Build and check
 
-**Моя робота.** Звірив кратності зв’язків у двох діаграмах. Для пари `Slot` і `Booking` розглянув випадок, коли один учасник скасував бронювання, а інший зайняв ту саму годину. У розкладі залишається один `Slot`, а в історії вже два записи `Booking`. Тому залишив зв’язок один-до-багатьох.
+| **Tool** | **What I asked** | **What I accepted** | **What I rejected, and why** |
+| --- | --- | --- | --- |
+| ChatGPT (Codex) | I asked Codex to implement UC2 in Python using SQLite and the models from Labs 1–4. | I ran the API locally and used Postman to check a successful booking (`201 Created`) and a second request for the same slot (`409 Conflict`). | I left the web interface out of this demo because I could verify UC2 directly through the API. |
+| ChatGPT (Codex) | I asked Codex to write and run automated tests for the booking rules and state transitions. | I kept the tests for all 20 state-event combinations, persistence after reopening the database and two concurrent requests for one slot. | No test suggestions were rejected. |
+| ChatGPT (Codex) | I asked Codex to compare the implementation with the models and document the differences. | I kept the comparison table and the extra `GET /bookings/{id}` endpoint, which makes it possible to check a booking after restarting the server. | I left real payments out of the demo. The `approved` flag lets me test both payment outcomes without charging anyone. |
+| ChatGPT (Codex) | I asked Codex to prepare the run instructions and publish the project on GitHub. | I used the sample requests in the guide to check the API in Postman. Codex verified that the diagrams displayed on GitHub. | No documentation suggestions were rejected. |
 
-**Що відхилив.** Обмеження `UNIQUE(slot_id)` для всіх бронювань. Воно заблокувало б повторне бронювання навіть після скасування першого.
-
-## [ЛР3. Поведінка](3-behavior/README.md)
-
-**Запит.** Показати послідовність дій у UC2 та скласти діаграму станів і таблицю подій для `Booking`.
-
-**Моя робота.** Проаналізував таблицю переходів. Особливу увагу звернув на події `pay` та `expire`. Наприклад, якщо зустріч починається о 10:00, о 09:59:59 учасник ще може оплатити бронювання. Рівно о 10:00 оплату вже відхилять, а адміністратор зможе закрити неоплачене бронювання.
-
-**Що відхилив.** Варіант, за якого оплату дозволено включно з моментом початку. Тоді в одну й ту саму секунду правила дозволяли б і оплату, і закриття бронювання.
-
-## [ЛР4. Архітектура](4-architecture/README.md)
-
-**Запит.** Підготувати два подання C4 з однієї моделі Structurizr DSL та описати захист від подвійного бронювання.
-
-**Моя робота.** Обґрунтував вибір SQLite. Для локального запуску достатньо Python і файла бази даних. Частковий унікальний індекс захищає активні бронювання, а історія скасувань зберігається. Врахував обмеження SQLite — одночасно записувати дані може лише одне з’єднання, тому навіть запити на різні кімнати можуть чекати.
-
-**Що відхилив.** Окрему перевірку доступності й подальшу вставку без транзакції. Два запити можуть одночасно побачити вільну годину. У [ADR-001](4-architecture/README.md) залишив транзакцію `BEGIN IMMEDIATE` та індекс `one_active_booking`.
-
-## [ЛР5. Реалізація та перевірка](5-build/README.md)
-
-**Запит.** Реалізувати UC2 на Python із SQLite, додати автоматизовані тести й порівняти поведінку програми з моделями.
-
-**Моя робота.** Самостійно запустив API локально та перевірив запити через Postman. Для порівняння з UC2 використав два приклади з інструкції — створення бронювання (`201 Created`) і повторний запит на вже зайняту годину (`409 Conflict`).
-
-**Автоматична перевірка.** Codex підготував і запустив [15 тестів](../tests/test_bookings.py). Усі пройшли. Зокрема, перевірено 20 комбінацій станів і подій, збереження даних після повторного відкриття бази та два одночасні запити на одну годину.
-
-**Що залишив за межами реалізації.** Окремий вебінтерфейс і реальну оплату. Для демонстрації UC2 достатньо HTTP-запитів. Поле `approved` імітує відповідь провайдера, тому успішний тест підтверджує зміну стану бронювання, але не списання коштів.
+Codex ran the [automated test suite](../tests/test_bookings.py) locally. All 15 tests passed.
