@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | **Tool** | ChatGPT (Codex) |
-| **What I asked** | I asked Codex to check which topics were available and draft the system description, business rules, use case diagram and UC2 Book Room specification for a coworking space. |
+| **What I asked** | I asked Codex to draft the system description, business rules, use case diagram and UC2 Book Room specification for a coworking space. |
 | **What I accepted** | I expanded the business rules and kept booking and payment as separate use cases. I checked that a booking in `PendingPayment` already reserves the slot, as required by BR-3. |
 | **What I rejected, and why** | |
 
